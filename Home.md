@@ -1,1 +1,1 @@
-Welcome to the Modular-Sonics wiki!
+Welcome to the Modular Sonics Wiki!
