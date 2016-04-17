@@ -1,0 +1,1 @@
+The functions of a sonic screwdriver are based on its power over sound waves, radiation, wavelengths, frequencies, signals, and electro-magnetism.
